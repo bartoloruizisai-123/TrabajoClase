@@ -1,0 +1,16 @@
+<%- include("templates/header.ejs") %>
+<div class="container my-4">
+    <h1 class="text-center text-primary mb-4">CONTÁCTANOS</h1>
+
+    <form action="/contactanos" id=formulario method="POST">
+        <label>Nombre</label>
+        <input class="form-control mb-3" type="text" name="nombre" id=nombre placeholder="Tu nombre">
+
+        <label>Edad</label>
+        <input class="form-control mb-3" name="edad" id=edad placerholder="Escribe tu edad"> 
+    
+        <button type="submit" class="btn btn-primary">Enviar</button>
+        <a href="home.ejs" class="btn btn-secondary">Regresar al Menú Principal</a>
+    </form>
+  </div>
+<%- include("templates/footer.ejs") %>
